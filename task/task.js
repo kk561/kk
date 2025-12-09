@@ -1315,3 +1315,296 @@
 // if(isOnline==true&&battery<10){
 //     console.log("Low battery warning")
 // }else{console.log("all good")}
+
+
+
+// let orderCount = 12;
+// let discount = 0;
+// if(orderCount>10){
+//     console.log("Discount applied: 20%")
+// }else
+//     if(orderCount>=5&&orderCount<=10){
+//         console.log("Discount applied: 10%")
+//     }else{console.log("Discount applied: 0%")}
+
+
+
+// 22/11/2025 Task 12
+
+
+// let marks=120;
+//   if(marks>=50 && marks<75){
+//     console.log("C")
+//      } else if(marks>=75&&marks<=89){
+//     console.log("B")
+//      }else if(marks>=90){
+//         console.log("A")
+//      }
+//   else
+//     {console.log("fail")}       
+
+// let num=0
+// if(num>0){
+//     console.log("positive")
+// }
+//    else if(num<0)
+//     console.log("negitive")
+
+//    else{console.log("zero")}
+
+// let temp=30
+// if(temp>=35){
+//     console.log("Hot")
+// }
+// else if(temp<=15){
+//     console.log("cold")
+// }
+// else{
+//     console.log("moderate")
+// }
+
+
+
+// let speed=75
+// if(speed>80){
+//     console.log("over");
+// }else
+//    if(speed>=40&&speed<=80){
+//     console.log("safe");
+//    }else
+//    {console.log("too slow");
+//    }
+
+// let age= 25
+// let haslicense=true
+// if(age<18){
+//     console.log("not eligible")
+// }else
+//     if(age>=18&&haslicense==false){
+//         console.log("need license")
+//     }else{console.log("you can drive")}
+
+// let username ="kk"
+// let password=155245
+// if(username=="kk"&&password==155245 ){
+//     console.log("login")
+// }else
+//     if(username =="kk"&&password!=155245){
+//         console.log("wrong password")
+//     }else{console.log("user not found")}
+
+// let num=15
+// if(num%3==0&&num%5==0){
+//     console.log("FizzBuzz")
+// }else
+//     if(num%3==0){
+//         console.log("Fizz")
+//     }else
+//         if(num%5==0)
+//             console.log("Buzz")
+//         else{console.log(num)}
+
+// let bill=5444
+// let member=true
+// if(member){
+//     if(bill>5000){
+//         console.log("20%off")
+//     }else{console.log("10%off")}
+// }else
+// if(bill>5000){
+//     if(!member){
+//         console.log("5%off")
+//     }
+// }else{console.log("No discount")}
+    
+// let age=67
+// if(age<60){
+//     if(age<12)
+//         console.log("Child")
+//     else{console.log("Standard")}
+// }else(console.log("Senior"))
+
+// let emailVerified=true
+// let phoneVerified=true
+// if(emailVerified){
+//     if(phoneVerified){
+//         console.log("Account Activated");
+//     }
+//     else{console.log("Verification Pending")}
+// }else
+//     if(phoneVerified){
+
+//         console.log("Verification Pending")
+//     }else{console.log("not verified")}
+
+
+// let days=2
+// switch(days){
+//     case 1:
+//         console.log("its Mondsay");break
+//     case 2:
+//         console.log("its tuesday");break
+//     case 3:
+//         console.log("its wednesday");break
+//     case 4:
+//         console.log("its trusday");break        
+//     case 5:
+//         console.log("its friday");break
+//     case 6:
+//         console.log("its saturday");break
+//     case 7:
+//         console.log("its sunday");break
+//     case 8:
+//         console.log("its sunday");break
+//     default:
+//         console.log("invalid");break                 
+//     }
+
+// let stock=15
+// let isblocked="enable"
+// if(stock==0){
+//     console.log("out of stock")
+// }else
+//     if(stock>0&&isblocked=="enable"){
+//         console.log("enable")
+//     }else{console.log("Not available")}
+
+
+// let score=30
+// let isCheated=true
+
+// if((isCheated)){
+//     console.log("qulified")
+//     if(score>=90){
+//         console.log("Topper")
+//     }else
+//     if(score>=60){let 
+//         console.log("Pass")
+// }else{console.log("failed")
+// }
+//  } else if(!isCheated){
+//         console.log("disqulified")
+//     }
+    
+
+// let age=19
+// let haspass=true
+//     if(age<18){
+//         console.log("not allowed")
+//     }else
+//         if(age>=18&&haspass){
+//             console.log( "Entry Granted") 
+//         }else{console.log("Pass Required")}
+
+// let item=5
+// let totalprice=1500
+// if(item==0){
+//     console.log("Cart empty")  
+// }else
+//     if(totalprice>2000){
+//         console.log("free shipping")
+//     }else
+//        {console.log("Shipping Charges Apply")}
+
+// let age=19
+// let medicalIssue= true
+
+// if(age<16){
+//     console.log("Not Allowed")
+
+// }else if(!medicalIssue){
+//     console.log( "Doctor Approval Needed")
+// }  else {console.log("Allowed")}
+
+// let dataUsed=50
+// if(dataUsed>100)
+//     console.log("Plan Suspended")
+// else
+//     if(dataUsed>80)
+//         console.log("Warning: High Usage")
+// else
+//     if(dataUsed>50)
+//         console.log("Consider Upgrade") 
+// else
+//     console.log("Normal usage")     
+
+// let rain =true
+// let temperature=10
+// if(rain){
+//     if(temperature<10)
+//         console.log("Wear Jacket & Carry Umbrella")
+// else
+//     if(temperature>=10){
+//         console.log("Carry Umbrella")
+//     }    
+// }else
+//     if(!rain)
+//         if(temperature<10){
+//             console.log("wear jacket")
+//         }else{console.log( "Normal Day")}
+
+// let a=[1,3,2,5,4,4,4,5,1];
+// for(i=a.length-1;i>-1;i--){
+//     console.log(a[i])
+// }
+
+
+
+// for in (accesses the keys) = works on all String, array and Object
+// for of (accesses the values) = works on only string and array and not on objects
+
+// let str = "hello world";
+// let arr = [1,3,5,2,44];
+
+// let obj = {
+//     name:"rajesh",
+//     age:22
+// } 
+
+// // console.log(obj.age);
+
+// for(let i of obj){
+//     // console.log(obj[i]); // When the values are dynamic then we use [] for accessing the properties
+//     console.log(i);
+// }
+
+// 5/12/2025
+
+// Print only the even numbers.
+
+// let a =[1,2,3,4]
+// for(let i of a){
+//     if(i%2==0){
+//         console.log(i)
+//     }
+// }
+
+// If a number is greater than 100, stop the loop.
+
+// let i;
+// let a=[1,2,3,,511,101]
+// for( i of a){
+//     if(i>100)
+//         break;
+// }
+// console.log(`${i} this no. is`)
+
+// let digits=0
+// let price=[1002,52,500,2000,600,1200,200,50,2,2202]
+// for(let i of price){
+//     if(i>500){
+//      (digits++)
+//     }
+// } 
+// console.log(digits)
+
+
+
+// let names=["ahdbfumn","yash","ahdjdjnmit","anjali"]
+
+// for(let i of names){
+//     if(i.length >= 5){
+//         console.log(i);
+//     }
+// }
+
